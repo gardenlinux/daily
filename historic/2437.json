@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "glDays": 2437,
+  "date": "Wed, 2026-12-02",
+  "timestamp": "2026-12-03T05:11:56.367Z",
+  "cached": true,
+  "packageDataPath": "packages/2437.json",
+  "packageIssuesPath": "packages/2437.json",
+  "packageStatus": {
+    "status": "success",
+    "issueCount": 0,
+    "totalCount": 132
+  },
+  "workflowStatuses": {
+    "28837699": "success",
+    "84300233": "success",
+    "84300234": "success",
+    "152444842": "unknown"
+  },
+  "workflowStatus": {
+    "stage-1": "success",
+    "stage-2": "success",
+    "stage-3": "success"
+  },
+  "pipelineStatus": "success",
+  "duration": "1h 59m",
+  "commitSha": "a55f24955f5c3fe61b940bda70e493edc3262422",
+  "workflowRuns": {
+    "28837699": {
+      "repo": "gardenlinux",
+      "workflowFile": "nightly.yml",
+      "workflowName": "Garden Linux Nightly - Schedule",
+      "runs": [
+        {
+          "id": 46808514539,
+          "html_url": "https://github.com/gardenlinux/gardenlinux/actions/runs/46808514539",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-02T04:15:12Z",
+          "updated_at": "2026-12-02T06:14:16Z",
+          "head_branch": "main",
+          "head_sha": "a55f24955f5c3fe61b940bda70e493edc3262422",
+          "workflow_url": "https://api.github.com/repos/gardenlinux/gardenlinux/actions/workflows/28837699"
+        }
+      ]
+    },
+    "84300233": {
+      "repo": "repo",
+      "workflowFile": "build.yml",
+      "workflowName": "Repo Build",
+      "runs": [
+        {
+          "id": 46780935551,
+          "html_url": "https://github.com/gardenlinux/repo/actions/runs/46780935551",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-02T00:40:53Z",
+          "updated_at": "2026-12-02T02:07:44Z",
+          "head_branch": "2437.0.0",
+          "head_sha": "32d69b4345719dcd9fd14f88e82f9a5b560ce7b6",
+          "workflow_url": "https://api.github.com/repos/gardenlinux/repo/actions/workflows/84300233"
+        }
+      ]
+    },
+    "84300234": {
+      "repo": "repo",
+      "workflowFile": "update.yml",
+      "workflowName": "Repo Update",
+      "runs": [
+        {
+          "id": 46780736498,
+          "html_url": "https://github.com/gardenlinux/repo/actions/runs/46780736498",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-02T00:39:29Z",
+          "updated_at": "2026-12-02T00:40:56Z",
+          "head_branch": "main",
+          "head_sha": "d93e72cb81de762ae9e7c95e1ea606dfff582075",
+          "workflow_url": "https://api.github.com/repos/gardenlinux/repo/actions/workflows/84300234"
+        }
+      ]
+    }
+  },
+  "workflowMetadata": {
+    "28837699": {
+      "repo": "gardenlinux",
+      "workflowFile": "nightly.yml",
+      "name": "Garden Linux Nightly - Schedule",
+      "workflowUrl": "https://github.com/gardenlinux/gardenlinux/actions/workflows/nightly.yml"
+    },
+    "84300233": {
+      "repo": "repo",
+      "workflowFile": "build.yml",
+      "name": "Repo Build",
+      "workflowUrl": "https://github.com/gardenlinux/repo/actions/workflows/build.yml"
+    },
+    "84300234": {
+      "repo": "repo",
+      "workflowFile": "update.yml",
+      "name": "Repo Update",
+      "workflowUrl": "https://github.com/gardenlinux/repo/actions/workflows/update.yml"
+    },
+    "152444842": {
+      "repo": "gardenlinux",
+      "workflowFile": "manual_release.yml",
+      "name": "Build and publish a release - Manual",
+      "workflowUrl": "https://github.com/gardenlinux/gardenlinux/actions/workflows/manual_release.yml"
+    }
+  }
+}
